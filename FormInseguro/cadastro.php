@@ -1,9 +1,7 @@
 <?php
 session_start();
 
-// Verifica se existe uma sessão ativa
 if (!isset($_SESSION['email'])) {
-    // Se não estiver logado, redireciona de volta para o login
     header('Location: login.php');
     exit;
 }
