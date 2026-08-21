@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>FormInseguro</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body>
+    <div class="login">
+      <h1>Formulario de Cadastro</h1>
+      <br />
+
+      <form method="post" action="grava.php">
+        <input
+          type="email"
+          name="email"
+          placeholder="Email:"
+          required="required"
+          id="email"
+        />
+        <input
+          type="password"
+          name="senha"
+          placeholder="Senha:"
+          required="required"
+          id="senha"
+        />
+        <button type="submit" class="btn btn-primary btn-block btn-large">
+          Cadastrar
+        </button>
+      </form>
+    </div>
+  </body>
+</html>
