@@ -11,7 +11,6 @@
 <div class="login">
     <h1>Preencha as Informações</h1><br>
     
-    <!-- Redirecionando para grava.php para processar os dados -->
     <form method="post" action="grava.php">
         <input type="text" name="email" placeholder="User:" required="required" id="email"/>
         <input type="password" name="senha" placeholder="Senha:" required="required" id="senha"/>
